@@ -1,6 +1,6 @@
 # Padé–Hanoi–Sierpiński Hierarchical Epidemic Theory (PHSET): Lean 4 Formalization & Open-Data Validation
 
-[![Verify Lean 4](https://github.com/sntntHb/epi-pade-hanoi-sierpinski-theory-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/epi-pade-hanoi-sierpinski-theory-lean4/actions/workflows/verify.yml)
+[![Verify Lean 4](https://github.com/sntntHb/epi-pade-hanoi-sierpinski-theory-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/epi-pade-hanoi-sierpinski-theory-lean4/actions/workflows/verify.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25567292.svg)](https://doi.org/10.5281/zenodo.25567292)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 A unified mathematical epidemiology framework synthesizing two prior machine-checked Lean 4 theorem suites:
@@ -44,3 +44,7 @@ python3 scripts/generate_figures.py
 
 - Full manuscript: [`paper/PAPER.md`](paper/PAPER.md) | [`paper/manuscript.tex`](paper/manuscript.tex) | [`paper/manuscript.pdf`](paper/manuscript.pdf)
 - Vector figures: [`figures/fig1_pade_hit_envelopes.svg`](figures/fig1_pade_hit_envelopes.svg), [`figures/fig2_us_hierarchy_sierpinski_hanoi.svg`](figures/fig2_us_hierarchy_sierpinski_hanoi.svg), [`figures/fig3_global_waves_phs_vs_sir.svg`](figures/fig3_global_waves_phs_vs_sir.svg), [`figures/fig4_mobility_paradox_covering.svg`](figures/fig4_mobility_paradox_covering.svg)
+
+## Citation & Permanent Archive
+- **Zenodo Version DOI (`v1.0.0`):** [`10.5281/zenodo.25567292`](https://doi.org/10.5281/zenodo.25567292)
+- **Zenodo Concept DOI (all versions):** [`10.5281/zenodo.25567291`](https://doi.org/10.5281/zenodo.25567291)
