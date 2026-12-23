@@ -1,0 +1,1967 @@
+{
+  "generated_utc": "2026-12-23T12:37:37.628422+00:00",
+  "datasets": {
+    "jhu_global_confirmed": {
+      "name": "JHU CSSE COVID-19 Global Confirmed Time Series",
+      "url": "https://raw.githubusercontent.com/CSSEGISandData/COVID-19/master/csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_confirmed_global.csv",
+      "citation": "Dong, E., Du, H., & Gardner, L. (2020). An interactive web-based dashboard to track COVID-19 in real time. The Lancet Infectious Diseases, 20(5), 533-534.",
+      "bytes": 1819904,
+      "sha256": "e6234a59eec4359d2577358b5220e1a7e3da74c162913cdb7d882db1413f98c2",
+      "rows": 289
+    },
+    "jhu_us_confirmed": {
+      "name": "JHU CSSE COVID-19 US County-Level Confirmed Time Series",
+      "url": "https://raw.githubusercontent.com/CSSEGISandData/COVID-19/master/csse_covid_19_data/csse_covid_19_time_series/time_series_covid19_confirmed_US.csv",
+      "citation": "Dong, E., Du, H., & Gardner, L. (2020). JHU CSSE COVID-19 Data Repository (US County Level).",
+      "bytes": 17801222,
+      "sha256": "e8fe5837b1a7ce09e6187ef778bf69fdcfa9fcd7015b1ba597f248b0736d8cf3",
+      "rows": 3342
+    },
+    "ebola_west_africa_2014": {
+      "name": "WHO / Rivers West Africa Ebola 2014-2015 Country Time Series",
+      "url": "https://raw.githubusercontent.com/cmrivers/ebola/master/country_timeseries.csv",
+      "citation": "Rivers, C. M. (2014-2015). Ebola Outbreak Data Repository (WHO/Ministry of Health situation reports).",
+      "bytes": 5674,
+      "sha256": "fda0a9972ec3bc827c7ccdae688acb85dc7c36581efee261c4bb439605d96be4",
+      "rows": 122
+    }
+  },
+  "test1_pade_hit_envelopes": [
+    {
+      "label": "Seasonal Influenza",
+      "R0": 1.5,
+      "CV": 1.0,
+      "nu": 0.5,
+      "hit_homogeneous": 0.333333,
+      "hit_exact": 0.183503,
+      "pade1_lower": 0.181818,
+      "pade1_upper": 0.185185,
+      "pade1_width": 0.003367,
+      "pade2_lower": 0.183486,
+      "pade2_upper": 0.183521,
+      "pade2_width": 3.4e-05,
+      "contraction_ratio": 0.010205
+    },
+    {
+      "label": "Ebola (West Africa 2014)",
+      "R0": 2.0,
+      "CV": 1.0,
+      "nu": 0.5,
+      "hit_homogeneous": 0.5,
+      "hit_exact": 0.292893,
+      "pade1_lower": 0.285714,
+      "pade1_upper": 0.3,
+      "pade1_width": 0.014286,
+      "pade2_lower": 0.292683,
+      "pade2_upper": 0.293103,
+      "pade2_width": 0.000421,
+      "contraction_ratio": 0.029437
+    },
+    {
+      "label": "SARS-CoV-2 Wild-Type (CV=1.0)",
+      "R0": 3.0,
+      "CV": 1.0,
+      "nu": 0.5,
+      "hit_homogeneous": 0.666667,
+      "hit_exact": 0.42265,
+      "pade1_lower": 0.4,
+      "pade1_upper": 0.444444,
+      "pade1_width": 0.044444,
+      "pade2_lower": 0.421053,
+      "pade2_upper": 0.424242,
+      "pade2_width": 0.00319,
+      "contraction_ratio": 0.07177
+    },
+    {
+      "label": "SARS-CoV-2 Wild-Type (CV=sqrt(2))",
+      "R0": 3.0,
+      "CV": 1.4142,
+      "nu": 0.333333,
+      "hit_homogeneous": 0.666667,
+      "hit_exact": 0.306639,
+      "pade1_lower": 0.285714,
+      "pade1_upper": 0.333333,
+      "pade1_width": 0.047619,
+      "pade2_lower": 0.305085,
+      "pade2_upper": 0.308458,
+      "pade2_width": 0.003373,
+      "contraction_ratio": 0.070832
+    },
+    {
+      "label": "SARS-CoV-2 Alpha/Delta",
+      "R0": 5.0,
+      "CV": 1.0,
+      "nu": 0.5,
+      "hit_homogeneous": 0.8,
+      "hit_exact": 0.552786,
+      "pade1_lower": 0.5,
+      "pade1_upper": 0.6,
+      "pade1_width": 0.1,
+      "pade2_lower": 0.545455,
+      "pade2_upper": 0.56,
+      "pade2_width": 0.014545,
+      "contraction_ratio": 0.145455
+    },
+    {
+      "label": "Measles (CV=1/sqrt(2))",
+      "R0": 12.0,
+      "CV": 0.7071,
+      "nu": 0.666667,
+      "hit_homogeneous": 0.916667,
+      "hit_exact": 0.809214,
+      "pade1_lower": 0.721311,
+      "pade1_upper": 0.85119,
+      "pade1_width": 0.129879,
+      "pade2_lower": 0.78812,
+      "pade2_upper": 0.823729,
+      "pade2_width": 0.035609,
+      "contraction_ratio": 0.274171
+    }
+  ],
+  "test2_early_subexponential": {
+    "covid19_countries": {
+      "Italy": {
+        "n_points": 42,
+        "q": 0.607,
+        "d_f_eff": 2.545,
+        "r2_ggm": 0.9277,
+        "r2_exp": 0.539,
+        "delta_aic": 75.8,
+        "c_start": 155,
+        "c_end": 139422,
+        "regime_note": "sub-exponential"
+      },
+      "Germany": {
+        "n_points": 42,
+        "q": 0.6437,
+        "d_f_eff": 2.806,
+        "r2_ggm": 0.9095,
+        "r2_exp": 0.6308,
+        "delta_aic": 57.04,
+        "c_start": 117,
+        "c_end": 127584,
+        "regime_note": "sub-exponential"
+      },
+      "Spain": {
+        "n_points": 42,
+        "q": 0.5787,
+        "d_f_eff": 2.373,
+        "r2_ggm": 0.8781,
+        "r2_exp": 0.4125,
+        "delta_aic": 64.03,
+        "c_start": 120,
+        "c_end": 184948,
+        "regime_note": "sub-exponential"
+      },
+      "France": {
+        "n_points": 38,
+        "q": 0.6966,
+        "d_f_eff": 3.296,
+        "r2_ggm": 0.8435,
+        "r2_exp": 0.6835,
+        "delta_aic": 24.76,
+        "c_start": 100,
+        "c_end": 129381,
+        "regime_note": "sub-exponential"
+      },
+      "United Kingdom": {
+        "n_points": 42,
+        "q": 0.713,
+        "d_f_eff": 3.484,
+        "r2_ggm": 0.9622,
+        "r2_exp": 0.8063,
+        "delta_aic": 66.6,
+        "c_start": 134,
+        "c_end": 112792,
+        "regime_note": "sub-exponential"
+      },
+      "US": {
+        "n_points": 42,
+        "q": 0.7359,
+        "d_f_eff": 3.787,
+        "r2_ggm": 0.9573,
+        "r2_exp": 0.8341,
+        "delta_aic": 55.04,
+        "c_start": 107,
+        "c_end": 743857,
+        "regime_note": "sub-exponential"
+      },
+      "Brazil": {
+        "n_points": 42,
+        "q": 0.6806,
+        "d_f_eff": 3.131,
+        "r2_ggm": 0.9884,
+        "r2_exp": 0.7707,
+        "delta_aic": 123.39,
+        "c_start": 151,
+        "c_end": 67446,
+        "regime_note": "sub-exponential"
+      },
+      "India": {
+        "n_points": 42,
+        "q": 0.7808,
+        "d_f_eff": 4.563,
+        "r2_ggm": 0.9775,
+        "r2_exp": 0.9005,
+        "delta_aic": 60.45,
+        "c_start": 102,
+        "c_end": 31324,
+        "regime_note": "sub-exponential"
+      },
+      "Sweden": {
+        "n_points": 42,
+        "q": 0.5869,
+        "d_f_eff": 2.421,
+        "r2_ggm": 0.9262,
+        "r2_exp": 0.4675,
+        "delta_aic": 81.02,
+        "c_start": 146,
+        "c_end": 15124,
+        "regime_note": "sub-exponential"
+      },
+      "Japan": {
+        "n_points": 42,
+        "q": 0.9902,
+        "d_f_eff": null,
+        "r2_ggm": 0.9003,
+        "r2_exp": 0.9002,
+        "delta_aic": -1.96,
+        "c_start": 112,
+        "c_end": 4110,
+        "regime_note": "near-exponential_exception"
+      },
+      "Korea, South": {
+        "n_points": 42,
+        "q": -0.5437,
+        "d_f_eff": null,
+        "r2_ggm": 0.3121,
+        "r2_exp": -2.2039,
+        "delta_aic": 62.62,
+        "c_start": 104,
+        "c_end": 10237,
+        "regime_note": "rapid_policy_downturn"
+      },
+      "Australia": {
+        "n_points": 42,
+        "q": -0.119,
+        "d_f_eff": null,
+        "r2_ggm": 0.0179,
+        "r2_exp": -1.56,
+        "delta_aic": 38.24,
+        "c_start": 107,
+        "c_end": 6677,
+        "regime_note": "rapid_policy_downturn"
+      }
+    },
+    "covid19_summary": {
+      "n_countries": 12,
+      "median_q": 0.6622,
+      "mean_q": 0.5292,
+      "frac_q_lt_1": "12/12"
+    },
+    "ebola_2014_countries": {
+      "Guinea": {
+        "n_points": 55,
+        "q": 0.6931,
+        "d_f_eff": 3.259,
+        "r2_ggm": 0.2109,
+        "r2_exp": 0.1695
+      },
+      "Liberia": {
+        "n_points": 33,
+        "q": 0.7912,
+        "d_f_eff": 4.789,
+        "r2_ggm": 0.705,
+        "r2_exp": 0.6559
+      },
+      "SierraLeone": {
+        "n_points": 40,
+        "q": 0.819,
+        "d_f_eff": 5.523,
+        "r2_ggm": 0.467,
+        "r2_exp": 0.4442
+      }
+    }
+  },
+  "test3_full_wave_phs_gem": {
+    "Italy": {
+      "n_points": 103,
+      "q": 0.7996,
+      "beta": 1.4034,
+      "nu": 0.7126,
+      "K_fit": 247041.9,
+      "r2_phs": 0.99,
+      "r2_sir": 0.7402,
+      "delta_aic": 331.64,
+      "obs_peak_frac": 0.2588,
+      "pred_peak_frac": 0.363,
+      "identifiability": "well_identified"
+    },
+    "Germany": {
+      "n_points": 103,
+      "q": 0.9629,
+      "beta": 2.3636,
+      "nu": 0.4231,
+      "K_fit": 214430.1,
+      "r2_phs": 0.9948,
+      "r2_sir": 0.6604,
+      "delta_aic": 426.59,
+      "obs_peak_frac": 0.3429,
+      "pred_peak_frac": 0.2895,
+      "identifiability": "well_identified"
+    },
+    "Spain": {
+      "n_points": 103,
+      "q": 0.868,
+      "beta": 2.0694,
+      "nu": 0.4832,
+      "K_fit": 268760.8,
+      "r2_phs": 0.8795,
+      "r2_sir": 0.5045,
+      "delta_aic": 141.67,
+      "obs_peak_frac": 0.2725,
+      "pred_peak_frac": 0.2955,
+      "identifiability": "well_identified"
+    },
+    "France": {
+      "n_points": 99,
+      "q": 0.8882,
+      "beta": 2.1631,
+      "nu": 0.4623,
+      "K_fit": 226397.0,
+      "r2_phs": 0.7349,
+      "r2_sir": 0.3756,
+      "delta_aic": 80.82,
+      "obs_peak_frac": 0.5856,
+      "pred_peak_frac": 0.2911,
+      "identifiability": "well_identified"
+    },
+    "United Kingdom": {
+      "n_points": 103,
+      "q": 0.7954,
+      "beta": 1.586,
+      "nu": 0.6305,
+      "K_fit": 316208.6,
+      "r2_phs": 0.9873,
+      "r2_sir": 0.7346,
+      "delta_aic": 309.1,
+      "obs_peak_frac": 0.3997,
+      "pred_peak_frac": 0.334,
+      "identifiability": "well_identified"
+    },
+    "US": {
+      "n_points": 103,
+      "q": 0.7447,
+      "beta": 3.2105,
+      "nu": 0.3115,
+      "K_fit": 4382422.0,
+      "r2_phs": 0.9581,
+      "r2_sir": 0.6373,
+      "delta_aic": 218.19,
+      "obs_peak_frac": 0.0948,
+      "pred_peak_frac": 0.1883,
+      "identifiability": "well_identified"
+    },
+    "Brazil": {
+      "n_points": 103,
+      "q": 0.7499,
+      "beta": 0.1059,
+      "nu": 9.4406,
+      "K_fit": 1450411.6,
+      "r2_phs": 0.9939,
+      "r2_sir": 0.9363,
+      "delta_aic": 238.11,
+      "obs_peak_frac": 0.8527,
+      "pred_peak_frac": 0.8762,
+      "identifiability": "incomplete_wave_unidentifiable_beta"
+    },
+    "India": {
+      "n_points": 103,
+      "q": 0.7564,
+      "beta": 0.0562,
+      "nu": 17.7965,
+      "K_fit": 1096636.0,
+      "r2_phs": 0.9942,
+      "r2_sir": 0.9391,
+      "delta_aic": 238.48,
+      "obs_peak_frac": 0.5,
+      "pred_peak_frac": 0.9308,
+      "identifiability": "incomplete_wave_unidentifiable_beta"
+    },
+    "Sweden": {
+      "n_points": 103,
+      "q": 0.4814,
+      "beta": 0.2247,
+      "nu": 4.4509,
+      "K_fit": 117194.0,
+      "r2_phs": 0.8863,
+      "r2_sir": 0.3662,
+      "delta_aic": 172.94,
+      "obs_peak_frac": 0.4481,
+      "pred_peak_frac": 0.6818,
+      "identifiability": "incomplete_wave_unidentifiable_beta"
+    },
+    "Japan": {
+      "n_points": 103,
+      "q": 1.1713,
+      "beta": 1.2706,
+      "nu": 0.787,
+      "K_fit": 17334.9,
+      "r2_phs": 0.9061,
+      "r2_sir": 0.8716,
+      "delta_aic": 28.28,
+      "obs_peak_frac": 0.4311,
+      "pred_peak_frac": 0.4797,
+      "identifiability": "rapid_npi_confounded"
+    },
+    "Korea, South": {
+      "n_points": 103,
+      "q": 1.0508,
+      "beta": 5.0286,
+      "nu": 0.1989,
+      "K_fit": 16406.6,
+      "r2_phs": 0.7287,
+      "r2_sir": 0.3152,
+      "delta_aic": 91.39,
+      "obs_peak_frac": 0.2277,
+      "pred_peak_frac": 0.1729,
+      "identifiability": "rapid_npi_confounded"
+    },
+    "Australia": {
+      "n_points": 103,
+      "q": 1.0616,
+      "beta": 2.5941,
+      "nu": 0.3855,
+      "K_fit": 8313.8,
+      "r2_phs": 0.8062,
+      "r2_sir": 0.3865,
+      "delta_aic": 114.71,
+      "obs_peak_frac": 0.378,
+      "pred_peak_frac": 0.2904,
+      "identifiability": "rapid_npi_confounded"
+    }
+  },
+  "test4_us_spatial_hierarchy": {
+    "national_prepeak": {
+      "q": 0.8067,
+      "r2_ggm": 0.9788,
+      "r2_exp": 0.9226,
+      "window_days": 34
+    },
+    "states_summary": {
+      "n": 40,
+      "median_q": 0.5675,
+      "q25": 0.4637,
+      "q75": 0.6905,
+      "frac_q_lt_1": "40/40"
+    },
+    "large_counties_summary": {
+      "n": 102,
+      "median_q": 0.5879,
+      "q25": 0.4731,
+      "q75": 0.7442,
+      "frac_q_lt_1": "96/102"
+    },
+    "county_colonization_frontier": {
+      "fit": {
+        "q": 0.5059,
+        "r2_ggm": 0.9916,
+        "r2_exp": 0.0457,
+        "window_days": 17
+      },
+      "max_active_counties_day180": 2818,
+      "series": [
+        {
+          "day": 40,
+          "active_counties": 1
+        },
+        {
+          "day": 41,
+          "active_counties": 1
+        },
+        {
+          "day": 42,
+          "active_counties": 3
+        },
+        {
+          "day": 43,
+          "active_counties": 5
+        },
+        {
+          "day": 44,
+          "active_counties": 6
+        },
+        {
+          "day": 45,
+          "active_counties": 8
+        },
+        {
+          "day": 46,
+          "active_counties": 8
+        },
+        {
+          "day": 47,
+          "active_counties": 10
+        },
+        {
+          "day": 48,
+          "active_counties": 14
+        },
+        {
+          "day": 49,
+          "active_counties": 19
+        },
+        {
+          "day": 50,
+          "active_counties": 28
+        },
+        {
+          "day": 51,
+          "active_counties": 38
+        },
+        {
+          "day": 52,
+          "active_counties": 59
+        },
+        {
+          "day": 53,
+          "active_counties": 62
+        },
+        {
+          "day": 54,
+          "active_counties": 87
+        },
+        {
+          "day": 55,
+          "active_counties": 108
+        },
+        {
+          "day": 56,
+          "active_counties": 136
+        },
+        {
+          "day": 57,
+          "active_counties": 179
+        },
+        {
+          "day": 58,
+          "active_counties": 219
+        },
+        {
+          "day": 59,
+          "active_counties": 261
+        },
+        {
+          "day": 60,
+          "active_counties": 301
+        },
+        {
+          "day": 61,
+          "active_counties": 348
+        },
+        {
+          "day": 62,
+          "active_counties": 391
+        },
+        {
+          "day": 63,
+          "active_counties": 433
+        },
+        {
+          "day": 64,
+          "active_counties": 491
+        },
+        {
+          "day": 65,
+          "active_counties": 572
+        },
+        {
+          "day": 66,
+          "active_counties": 641
+        },
+        {
+          "day": 67,
+          "active_counties": 687
+        },
+        {
+          "day": 68,
+          "active_counties": 750
+        },
+        {
+          "day": 69,
+          "active_counties": 820
+        },
+        {
+          "day": 70,
+          "active_counties": 882
+        },
+        {
+          "day": 71,
+          "active_counties": 937
+        },
+        {
+          "day": 72,
+          "active_counties": 999
+        },
+        {
+          "day": 73,
+          "active_counties": 1077
+        },
+        {
+          "day": 74,
+          "active_counties": 1133
+        },
+        {
+          "day": 75,
+          "active_counties": 1185
+        },
+        {
+          "day": 76,
+          "active_counties": 1250
+        },
+        {
+          "day": 77,
+          "active_counties": 1297
+        },
+        {
+          "day": 78,
+          "active_counties": 1342
+        },
+        {
+          "day": 79,
+          "active_counties": 1384
+        },
+        {
+          "day": 80,
+          "active_counties": 1429
+        },
+        {
+          "day": 81,
+          "active_counties": 1461
+        },
+        {
+          "day": 82,
+          "active_counties": 1495
+        },
+        {
+          "day": 83,
+          "active_counties": 1525
+        },
+        {
+          "day": 84,
+          "active_counties": 1554
+        },
+        {
+          "day": 85,
+          "active_counties": 1586
+        },
+        {
+          "day": 86,
+          "active_counties": 1619
+        },
+        {
+          "day": 87,
+          "active_counties": 1640
+        },
+        {
+          "day": 88,
+          "active_counties": 1660
+        },
+        {
+          "day": 89,
+          "active_counties": 1684
+        },
+        {
+          "day": 90,
+          "active_counties": 1707
+        },
+        {
+          "day": 91,
+          "active_counties": 1730
+        },
+        {
+          "day": 92,
+          "active_counties": 1754
+        },
+        {
+          "day": 93,
+          "active_counties": 1779
+        },
+        {
+          "day": 94,
+          "active_counties": 1801
+        },
+        {
+          "day": 95,
+          "active_counties": 1817
+        },
+        {
+          "day": 96,
+          "active_counties": 1839
+        },
+        {
+          "day": 97,
+          "active_counties": 1862
+        },
+        {
+          "day": 98,
+          "active_counties": 1891
+        },
+        {
+          "day": 99,
+          "active_counties": 1915
+        },
+        {
+          "day": 100,
+          "active_counties": 1933
+        },
+        {
+          "day": 101,
+          "active_counties": 1958
+        },
+        {
+          "day": 102,
+          "active_counties": 1972
+        },
+        {
+          "day": 103,
+          "active_counties": 1982
+        },
+        {
+          "day": 104,
+          "active_counties": 1999
+        },
+        {
+          "day": 105,
+          "active_counties": 2021
+        },
+        {
+          "day": 106,
+          "active_counties": 2032
+        },
+        {
+          "day": 107,
+          "active_counties": 2046
+        },
+        {
+          "day": 108,
+          "active_counties": 2053
+        },
+        {
+          "day": 109,
+          "active_counties": 2064
+        },
+        {
+          "day": 110,
+          "active_counties": 2072
+        },
+        {
+          "day": 111,
+          "active_counties": 2084
+        },
+        {
+          "day": 112,
+          "active_counties": 2103
+        },
+        {
+          "day": 113,
+          "active_counties": 2117
+        },
+        {
+          "day": 114,
+          "active_counties": 2125
+        },
+        {
+          "day": 115,
+          "active_counties": 2140
+        },
+        {
+          "day": 116,
+          "active_counties": 2144
+        },
+        {
+          "day": 117,
+          "active_counties": 2159
+        },
+        {
+          "day": 118,
+          "active_counties": 2170
+        },
+        {
+          "day": 119,
+          "active_counties": 2182
+        },
+        {
+          "day": 120,
+          "active_counties": 2191
+        },
+        {
+          "day": 121,
+          "active_counties": 2208
+        },
+        {
+          "day": 122,
+          "active_counties": 2224
+        },
+        {
+          "day": 123,
+          "active_counties": 2237
+        },
+        {
+          "day": 124,
+          "active_counties": 2243
+        },
+        {
+          "day": 125,
+          "active_counties": 2250
+        },
+        {
+          "day": 126,
+          "active_counties": 2268
+        },
+        {
+          "day": 127,
+          "active_counties": 2278
+        },
+        {
+          "day": 128,
+          "active_counties": 2292
+        },
+        {
+          "day": 129,
+          "active_counties": 2297
+        },
+        {
+          "day": 130,
+          "active_counties": 2302
+        },
+        {
+          "day": 131,
+          "active_counties": 2313
+        },
+        {
+          "day": 132,
+          "active_counties": 2323
+        },
+        {
+          "day": 133,
+          "active_counties": 2333
+        },
+        {
+          "day": 134,
+          "active_counties": 2351
+        },
+        {
+          "day": 135,
+          "active_counties": 2367
+        },
+        {
+          "day": 136,
+          "active_counties": 2371
+        },
+        {
+          "day": 137,
+          "active_counties": 2377
+        },
+        {
+          "day": 138,
+          "active_counties": 2380
+        },
+        {
+          "day": 139,
+          "active_counties": 2389
+        },
+        {
+          "day": 140,
+          "active_counties": 2399
+        },
+        {
+          "day": 141,
+          "active_counties": 2407
+        },
+        {
+          "day": 142,
+          "active_counties": 2416
+        },
+        {
+          "day": 143,
+          "active_counties": 2431
+        },
+        {
+          "day": 144,
+          "active_counties": 2439
+        },
+        {
+          "day": 145,
+          "active_counties": 2450
+        },
+        {
+          "day": 146,
+          "active_counties": 2457
+        },
+        {
+          "day": 147,
+          "active_counties": 2474
+        },
+        {
+          "day": 148,
+          "active_counties": 2490
+        },
+        {
+          "day": 149,
+          "active_counties": 2499
+        },
+        {
+          "day": 150,
+          "active_counties": 2504
+        }
+      ]
+    },
+    "core_periphery_arrival": {
+      "n_counties": 2813,
+      "pearson_r_logsize_arrival": -0.799,
+      "top10pct_hub_median_day": 58,
+      "bottom50pct_periphery_median_day": 109,
+      "arrival_gap_days": 51,
+      "scatter_sample": [
+        {
+          "log_cases_d150": 4.939,
+          "arrival_day": 48
+        },
+        {
+          "log_cases_d150": 4.395,
+          "arrival_day": 54
+        },
+        {
+          "log_cases_d150": 4.184,
+          "arrival_day": 51
+        },
+        {
+          "log_cases_d150": 4.057,
+          "arrival_day": 56
+        },
+        {
+          "log_cases_d150": 3.964,
+          "arrival_day": 40
+        },
+        {
+          "log_cases_d150": 3.886,
+          "arrival_day": 57
+        },
+        {
+          "log_cases_d150": 3.841,
+          "arrival_day": 56
+        },
+        {
+          "log_cases_d150": 3.736,
+          "arrival_day": 52
+        },
+        {
+          "log_cases_d150": 3.66,
+          "arrival_day": 55
+        },
+        {
+          "log_cases_d150": 3.596,
+          "arrival_day": 62
+        },
+        {
+          "log_cases_d150": 3.536,
+          "arrival_day": 56
+        },
+        {
+          "log_cases_d150": 3.485,
+          "arrival_day": 77
+        },
+        {
+          "log_cases_d150": 3.448,
+          "arrival_day": 66
+        },
+        {
+          "log_cases_d150": 3.404,
+          "arrival_day": 66
+        },
+        {
+          "log_cases_d150": 3.37,
+          "arrival_day": 62
+        },
+        {
+          "log_cases_d150": 3.331,
+          "arrival_day": 65
+        },
+        {
+          "log_cases_d150": 3.296,
+          "arrival_day": 61
+        },
+        {
+          "log_cases_d150": 3.267,
+          "arrival_day": 58
+        },
+        {
+          "log_cases_d150": 3.238,
+          "arrival_day": 60
+        },
+        {
+          "log_cases_d150": 3.2,
+          "arrival_day": 65
+        },
+        {
+          "log_cases_d150": 3.166,
+          "arrival_day": 73
+        },
+        {
+          "log_cases_d150": 3.135,
+          "arrival_day": 59
+        },
+        {
+          "log_cases_d150": 3.114,
+          "arrival_day": 58
+        },
+        {
+          "log_cases_d150": 3.082,
+          "arrival_day": 64
+        },
+        {
+          "log_cases_d150": 3.067,
+          "arrival_day": 58
+        },
+        {
+          "log_cases_d150": 3.03,
+          "arrival_day": 64
+        },
+        {
+          "log_cases_d150": 3.012,
+          "arrival_day": 66
+        },
+        {
+          "log_cases_d150": 2.986,
+          "arrival_day": 72
+        },
+        {
+          "log_cases_d150": 2.965,
+          "arrival_day": 61
+        },
+        {
+          "log_cases_d150": 2.95,
+          "arrival_day": 72
+        },
+        {
+          "log_cases_d150": 2.93,
+          "arrival_day": 58
+        },
+        {
+          "log_cases_d150": 2.907,
+          "arrival_day": 59
+        },
+        {
+          "log_cases_d150": 2.889,
+          "arrival_day": 67
+        },
+        {
+          "log_cases_d150": 2.874,
+          "arrival_day": 69
+        },
+        {
+          "log_cases_d150": 2.856,
+          "arrival_day": 73
+        },
+        {
+          "log_cases_d150": 2.838,
+          "arrival_day": 61
+        },
+        {
+          "log_cases_d150": 2.819,
+          "arrival_day": 61
+        },
+        {
+          "log_cases_d150": 2.809,
+          "arrival_day": 61
+        },
+        {
+          "log_cases_d150": 2.792,
+          "arrival_day": 77
+        },
+        {
+          "log_cases_d150": 2.769,
+          "arrival_day": 55
+        },
+        {
+          "log_cases_d150": 2.757,
+          "arrival_day": 64
+        },
+        {
+          "log_cases_d150": 2.748,
+          "arrival_day": 57
+        },
+        {
+          "log_cases_d150": 2.728,
+          "arrival_day": 60
+        },
+        {
+          "log_cases_d150": 2.713,
+          "arrival_day": 70
+        },
+        {
+          "log_cases_d150": 2.696,
+          "arrival_day": 67
+        },
+        {
+          "log_cases_d150": 2.682,
+          "arrival_day": 62
+        },
+        {
+          "log_cases_d150": 2.665,
+          "arrival_day": 65
+        },
+        {
+          "log_cases_d150": 2.644,
+          "arrival_day": 72
+        },
+        {
+          "log_cases_d150": 2.631,
+          "arrival_day": 70
+        },
+        {
+          "log_cases_d150": 2.618,
+          "arrival_day": 69
+        },
+        {
+          "log_cases_d150": 2.607,
+          "arrival_day": 69
+        },
+        {
+          "log_cases_d150": 2.599,
+          "arrival_day": 72
+        },
+        {
+          "log_cases_d150": 2.588,
+          "arrival_day": 69
+        },
+        {
+          "log_cases_d150": 2.575,
+          "arrival_day": 58
+        },
+        {
+          "log_cases_d150": 2.561,
+          "arrival_day": 62
+        },
+        {
+          "log_cases_d150": 2.55,
+          "arrival_day": 65
+        },
+        {
+          "log_cases_d150": 2.535,
+          "arrival_day": 65
+        },
+        {
+          "log_cases_d150": 2.525,
+          "arrival_day": 69
+        },
+        {
+          "log_cases_d150": 2.511,
+          "arrival_day": 89
+        },
+        {
+          "log_cases_d150": 2.5,
+          "arrival_day": 68
+        },
+        {
+          "log_cases_d150": 2.489,
+          "arrival_day": 105
+        },
+        {
+          "log_cases_d150": 2.473,
+          "arrival_day": 71
+        },
+        {
+          "log_cases_d150": 2.453,
+          "arrival_day": 126
+        },
+        {
+          "log_cases_d150": 2.444,
+          "arrival_day": 79
+        },
+        {
+          "log_cases_d150": 2.435,
+          "arrival_day": 94
+        },
+        {
+          "log_cases_d150": 2.427,
+          "arrival_day": 69
+        },
+        {
+          "log_cases_d150": 2.415,
+          "arrival_day": 62
+        },
+        {
+          "log_cases_d150": 2.407,
+          "arrival_day": 142
+        },
+        {
+          "log_cases_d150": 2.393,
+          "arrival_day": 65
+        },
+        {
+          "log_cases_d150": 2.387,
+          "arrival_day": 70
+        },
+        {
+          "log_cases_d150": 2.377,
+          "arrival_day": 74
+        },
+        {
+          "log_cases_d150": 2.36,
+          "arrival_day": 94
+        },
+        {
+          "log_cases_d150": 2.352,
+          "arrival_day": 73
+        },
+        {
+          "log_cases_d150": 2.346,
+          "arrival_day": 71
+        },
+        {
+          "log_cases_d150": 2.336,
+          "arrival_day": 75
+        },
+        {
+          "log_cases_d150": 2.328,
+          "arrival_day": 80
+        },
+        {
+          "log_cases_d150": 2.314,
+          "arrival_day": 63
+        },
+        {
+          "log_cases_d150": 2.307,
+          "arrival_day": 78
+        },
+        {
+          "log_cases_d150": 2.294,
+          "arrival_day": 66
+        },
+        {
+          "log_cases_d150": 2.283,
+          "arrival_day": 73
+        },
+        {
+          "log_cases_d150": 2.274,
+          "arrival_day": 79
+        },
+        {
+          "log_cases_d150": 2.265,
+          "arrival_day": 74
+        },
+        {
+          "log_cases_d150": 2.255,
+          "arrival_day": 82
+        },
+        {
+          "log_cases_d150": 2.248,
+          "arrival_day": 66
+        },
+        {
+          "log_cases_d150": 2.238,
+          "arrival_day": 82
+        },
+        {
+          "log_cases_d150": 2.228,
+          "arrival_day": 76
+        },
+        {
+          "log_cases_d150": 2.217,
+          "arrival_day": 76
+        },
+        {
+          "log_cases_d150": 2.199,
+          "arrival_day": 63
+        },
+        {
+          "log_cases_d150": 2.19,
+          "arrival_day": 69
+        },
+        {
+          "log_cases_d150": 2.173,
+          "arrival_day": 57
+        },
+        {
+          "log_cases_d150": 2.161,
+          "arrival_day": 73
+        },
+        {
+          "log_cases_d150": 2.149,
+          "arrival_day": 69
+        },
+        {
+          "log_cases_d150": 2.137,
+          "arrival_day": 66
+        },
+        {
+          "log_cases_d150": 2.127,
+          "arrival_day": 73
+        },
+        {
+          "log_cases_d150": 2.117,
+          "arrival_day": 82
+        },
+        {
+          "log_cases_d150": 2.104,
+          "arrival_day": 73
+        },
+        {
+          "log_cases_d150": 2.093,
+          "arrival_day": 71
+        },
+        {
+          "log_cases_d150": 2.083,
+          "arrival_day": 114
+        },
+        {
+          "log_cases_d150": 2.076,
+          "arrival_day": 64
+        },
+        {
+          "log_cases_d150": 2.064,
+          "arrival_day": 69
+        },
+        {
+          "log_cases_d150": 2.053,
+          "arrival_day": 110
+        },
+        {
+          "log_cases_d150": 2.045,
+          "arrival_day": 64
+        },
+        {
+          "log_cases_d150": 2.037,
+          "arrival_day": 74
+        },
+        {
+          "log_cases_d150": 2.033,
+          "arrival_day": 74
+        },
+        {
+          "log_cases_d150": 2.025,
+          "arrival_day": 73
+        },
+        {
+          "log_cases_d150": 2.013,
+          "arrival_day": 105
+        },
+        {
+          "log_cases_d150": 2.009,
+          "arrival_day": 69
+        },
+        {
+          "log_cases_d150": 1.991,
+          "arrival_day": 78
+        },
+        {
+          "log_cases_d150": 1.987,
+          "arrival_day": 63
+        },
+        {
+          "log_cases_d150": 1.978,
+          "arrival_day": 68
+        },
+        {
+          "log_cases_d150": 1.968,
+          "arrival_day": 96
+        },
+        {
+          "log_cases_d150": 1.959,
+          "arrival_day": 70
+        },
+        {
+          "log_cases_d150": 1.949,
+          "arrival_day": 71
+        },
+        {
+          "log_cases_d150": 1.94,
+          "arrival_day": 76
+        },
+        {
+          "log_cases_d150": 1.934,
+          "arrival_day": 84
+        },
+        {
+          "log_cases_d150": 1.924,
+          "arrival_day": 77
+        },
+        {
+          "log_cases_d150": 1.914,
+          "arrival_day": 75
+        },
+        {
+          "log_cases_d150": 1.908,
+          "arrival_day": 76
+        },
+        {
+          "log_cases_d150": 1.892,
+          "arrival_day": 76
+        },
+        {
+          "log_cases_d150": 1.881,
+          "arrival_day": 75
+        },
+        {
+          "log_cases_d150": 1.869,
+          "arrival_day": 73
+        },
+        {
+          "log_cases_d150": 1.863,
+          "arrival_day": 111
+        },
+        {
+          "log_cases_d150": 1.851,
+          "arrival_day": 65
+        },
+        {
+          "log_cases_d150": 1.845,
+          "arrival_day": 75
+        },
+        {
+          "log_cases_d150": 1.833,
+          "arrival_day": 68
+        },
+        {
+          "log_cases_d150": 1.82,
+          "arrival_day": 90
+        },
+        {
+          "log_cases_d150": 1.813,
+          "arrival_day": 108
+        },
+        {
+          "log_cases_d150": 1.806,
+          "arrival_day": 76
+        },
+        {
+          "log_cases_d150": 1.799,
+          "arrival_day": 89
+        },
+        {
+          "log_cases_d150": 1.785,
+          "arrival_day": 111
+        },
+        {
+          "log_cases_d150": 1.785,
+          "arrival_day": 101
+        },
+        {
+          "log_cases_d150": 1.771,
+          "arrival_day": 85
+        },
+        {
+          "log_cases_d150": 1.763,
+          "arrival_day": 63
+        },
+        {
+          "log_cases_d150": 1.756,
+          "arrival_day": 75
+        },
+        {
+          "log_cases_d150": 1.748,
+          "arrival_day": 86
+        },
+        {
+          "log_cases_d150": 1.74,
+          "arrival_day": 74
+        },
+        {
+          "log_cases_d150": 1.732,
+          "arrival_day": 95
+        },
+        {
+          "log_cases_d150": 1.732,
+          "arrival_day": 69
+        },
+        {
+          "log_cases_d150": 1.724,
+          "arrival_day": 70
+        },
+        {
+          "log_cases_d150": 1.716,
+          "arrival_day": 77
+        },
+        {
+          "log_cases_d150": 1.708,
+          "arrival_day": 73
+        },
+        {
+          "log_cases_d150": 1.699,
+          "arrival_day": 79
+        },
+        {
+          "log_cases_d150": 1.69,
+          "arrival_day": 85
+        },
+        {
+          "log_cases_d150": 1.681,
+          "arrival_day": 76
+        },
+        {
+          "log_cases_d150": 1.681,
+          "arrival_day": 73
+        },
+        {
+          "log_cases_d150": 1.672,
+          "arrival_day": 76
+        },
+        {
+          "log_cases_d150": 1.663,
+          "arrival_day": 93
+        },
+        {
+          "log_cases_d150": 1.653,
+          "arrival_day": 100
+        },
+        {
+          "log_cases_d150": 1.643,
+          "arrival_day": 97
+        },
+        {
+          "log_cases_d150": 1.633,
+          "arrival_day": 122
+        },
+        {
+          "log_cases_d150": 1.623,
+          "arrival_day": 68
+        },
+        {
+          "log_cases_d150": 1.623,
+          "arrival_day": 131
+        },
+        {
+          "log_cases_d150": 1.613,
+          "arrival_day": 112
+        },
+        {
+          "log_cases_d150": 1.602,
+          "arrival_day": 101
+        },
+        {
+          "log_cases_d150": 1.591,
+          "arrival_day": 99
+        },
+        {
+          "log_cases_d150": 1.58,
+          "arrival_day": 85
+        },
+        {
+          "log_cases_d150": 1.568,
+          "arrival_day": 80
+        },
+        {
+          "log_cases_d150": 1.556,
+          "arrival_day": 84
+        },
+        {
+          "log_cases_d150": 1.544,
+          "arrival_day": 134
+        },
+        {
+          "log_cases_d150": 1.544,
+          "arrival_day": 98
+        },
+        {
+          "log_cases_d150": 1.531,
+          "arrival_day": 72
+        },
+        {
+          "log_cases_d150": 1.519,
+          "arrival_day": 76
+        },
+        {
+          "log_cases_d150": 1.505,
+          "arrival_day": 104
+        },
+        {
+          "log_cases_d150": 1.505,
+          "arrival_day": 89
+        },
+        {
+          "log_cases_d150": 1.491,
+          "arrival_day": 73
+        },
+        {
+          "log_cases_d150": 1.477,
+          "arrival_day": 134
+        },
+        {
+          "log_cases_d150": 1.477,
+          "arrival_day": 123
+        },
+        {
+          "log_cases_d150": 1.462,
+          "arrival_day": 116
+        },
+        {
+          "log_cases_d150": 1.447,
+          "arrival_day": 93
+        },
+        {
+          "log_cases_d150": 1.431,
+          "arrival_day": 88
+        },
+        {
+          "log_cases_d150": 1.431,
+          "arrival_day": 80
+        },
+        {
+          "log_cases_d150": 1.415,
+          "arrival_day": 124
+        },
+        {
+          "log_cases_d150": 1.415,
+          "arrival_day": 122
+        },
+        {
+          "log_cases_d150": 1.398,
+          "arrival_day": 63
+        },
+        {
+          "log_cases_d150": 1.398,
+          "arrival_day": 105
+        },
+        {
+          "log_cases_d150": 1.38,
+          "arrival_day": 105
+        },
+        {
+          "log_cases_d150": 1.38,
+          "arrival_day": 128
+        },
+        {
+          "log_cases_d150": 1.362,
+          "arrival_day": 107
+        },
+        {
+          "log_cases_d150": 1.342,
+          "arrival_day": 139
+        },
+        {
+          "log_cases_d150": 1.342,
+          "arrival_day": 145
+        },
+        {
+          "log_cases_d150": 1.322,
+          "arrival_day": 140
+        },
+        {
+          "log_cases_d150": 1.322,
+          "arrival_day": 74
+        },
+        {
+          "log_cases_d150": 1.322,
+          "arrival_day": 125
+        },
+        {
+          "log_cases_d150": 1.301,
+          "arrival_day": 91
+        },
+        {
+          "log_cases_d150": 1.301,
+          "arrival_day": 127
+        },
+        {
+          "log_cases_d150": 1.279,
+          "arrival_day": 136
+        },
+        {
+          "log_cases_d150": 1.279,
+          "arrival_day": 69
+        },
+        {
+          "log_cases_d150": 1.255,
+          "arrival_day": 109
+        },
+        {
+          "log_cases_d150": 1.255,
+          "arrival_day": 141
+        },
+        {
+          "log_cases_d150": 1.23,
+          "arrival_day": 135
+        },
+        {
+          "log_cases_d150": 1.23,
+          "arrival_day": 126
+        },
+        {
+          "log_cases_d150": 1.204,
+          "arrival_day": 143
+        },
+        {
+          "log_cases_d150": 1.204,
+          "arrival_day": 142
+        },
+        {
+          "log_cases_d150": 1.176,
+          "arrival_day": 122
+        },
+        {
+          "log_cases_d150": 1.176,
+          "arrival_day": 122
+        },
+        {
+          "log_cases_d150": 1.146,
+          "arrival_day": 148
+        },
+        {
+          "log_cases_d150": 1.146,
+          "arrival_day": 98
+        },
+        {
+          "log_cases_d150": 1.114,
+          "arrival_day": 122
+        },
+        {
+          "log_cases_d150": 1.114,
+          "arrival_day": 134
+        },
+        {
+          "log_cases_d150": 1.114,
+          "arrival_day": 145
+        },
+        {
+          "log_cases_d150": 1.079,
+          "arrival_day": 142
+        },
+        {
+          "log_cases_d150": 1.079,
+          "arrival_day": 98
+        },
+        {
+          "log_cases_d150": 1.079,
+          "arrival_day": 113
+        },
+        {
+          "log_cases_d150": 1.079,
+          "arrival_day": 123
+        },
+        {
+          "log_cases_d150": 1.041,
+          "arrival_day": 148
+        },
+        {
+          "log_cases_d150": 1.041,
+          "arrival_day": 147
+        },
+        {
+          "log_cases_d150": 1.0,
+          "arrival_day": 147
+        },
+        {
+          "log_cases_d150": 1.0,
+          "arrival_day": 149
+        },
+        {
+          "log_cases_d150": 1.0,
+          "arrival_day": 142
+        },
+        {
+          "log_cases_d150": 0.954,
+          "arrival_day": 105
+        },
+        {
+          "log_cases_d150": 0.954,
+          "arrival_day": 163
+        },
+        {
+          "log_cases_d150": 0.954,
+          "arrival_day": 157
+        },
+        {
+          "log_cases_d150": 0.954,
+          "arrival_day": 152
+        },
+        {
+          "log_cases_d150": 0.903,
+          "arrival_day": 173
+        },
+        {
+          "log_cases_d150": 0.903,
+          "arrival_day": 153
+        },
+        {
+          "log_cases_d150": 0.845,
+          "arrival_day": 158
+        },
+        {
+          "log_cases_d150": 0.845,
+          "arrival_day": 164
+        },
+        {
+          "log_cases_d150": 0.845,
+          "arrival_day": 174
+        },
+        {
+          "log_cases_d150": 0.845,
+          "arrival_day": 160
+        },
+        {
+          "log_cases_d150": 0.778,
+          "arrival_day": 164
+        },
+        {
+          "log_cases_d150": 0.778,
+          "arrival_day": 167
+        },
+        {
+          "log_cases_d150": 0.778,
+          "arrival_day": 156
+        },
+        {
+          "log_cases_d150": 0.778,
+          "arrival_day": 168
+        },
+        {
+          "log_cases_d150": 0.699,
+          "arrival_day": 171
+        },
+        {
+          "log_cases_d150": 0.699,
+          "arrival_day": 160
+        },
+        {
+          "log_cases_d150": 0.699,
+          "arrival_day": 165
+        },
+        {
+          "log_cases_d150": 0.602,
+          "arrival_day": 178
+        },
+        {
+          "log_cases_d150": 0.602,
+          "arrival_day": 175
+        },
+        {
+          "log_cases_d150": 0.602,
+          "arrival_day": 170
+        },
+        {
+          "log_cases_d150": 0.477,
+          "arrival_day": 166
+        },
+        {
+          "log_cases_d150": 0.477,
+          "arrival_day": 174
+        },
+        {
+          "log_cases_d150": 0.477,
+          "arrival_day": 177
+        },
+        {
+          "log_cases_d150": 0.301,
+          "arrival_day": 172
+        },
+        {
+          "log_cases_d150": 0.0,
+          "arrival_day": 57
+        },
+        {
+          "log_cases_d150": 0.0,
+          "arrival_day": 160
+        }
+      ]
+    }
+  },
+  "test5_weekday_reporting_and_covering": {
+    "erdos5_schedule": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        12
+      ]
+    ],
+    "erdos5_reciprocal_sum": "4/3",
+    "weekday_profiles": {
+      "US": {
+        "mon_to_sun_relative": [
+          0.9159,
+          1.0086,
+          1.0512,
+          1.0999,
+          1.0748,
+          0.9676,
+          0.882
+        ],
+        "min_day_rel": 0.882,
+        "max_day_rel": 1.0999,
+        "weekend_vs_weekday_ratio": 0.8978
+      },
+      "Germany": {
+        "mon_to_sun_relative": [
+          0.8073,
+          0.8737,
+          0.9363,
+          1.1156,
+          1.2267,
+          1.162,
+          0.8786
+        ],
+        "min_day_rel": 0.8073,
+        "max_day_rel": 1.2267,
+        "weekend_vs_weekday_ratio": 1.0286
+      },
+      "United Kingdom": {
+        "mon_to_sun_relative": [
+          1.055,
+          1.0899,
+          1.1426,
+          1.0487,
+          1.0399,
+          0.8418,
+          0.7821
+        ],
+        "min_day_rel": 0.7821,
+        "max_day_rel": 1.1426,
+        "weekend_vs_weekday_ratio": 0.7551
+      },
+      "Italy": {
+        "mon_to_sun_relative": [
+          0.8249,
+          0.8764,
+          0.9683,
+          1.0605,
+          1.1021,
+          1.1545,
+          1.0131
+        ],
+        "min_day_rel": 0.8249,
+        "max_day_rel": 1.1545,
+        "weekend_vs_weekday_ratio": 1.1214
+      },
+      "Japan": {
+        "mon_to_sun_relative": [
+          0.6789,
+          0.9677,
+          1.0155,
+          1.1242,
+          1.1167,
+          1.1871,
+          0.91
+        ],
+        "min_day_rel": 0.6789,
+        "max_day_rel": 1.1871,
+        "weekend_vs_weekday_ratio": 1.0693
+      }
+    }
+  }
+}

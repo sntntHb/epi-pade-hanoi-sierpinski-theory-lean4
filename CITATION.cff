@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this mathematical epidemiology theory, Lean 4 formalization, or open-data validation suite, please cite it using the metadata below."
+title: "Padé–Hanoi–Sierpiński Hierarchical Epidemic Theory (PHSET): Lean 4 Formalization and Multi-Scale Open-Data Empirical Validation"
+version: 1.0.0
+date-released: 2026-12-23
+license: MIT
+repository-code: "https://github.com/sntntHb/epi-pade-hanoi-sierpinski-theory-lean4"
+url: "https://github.com/sntntHb/epi-pade-hanoi-sierpinski-theory-lean4"
+authors:
+  - family-names: "Takeyama"
+    given-names: "Keito"
+abstract: >-
+  We introduce and formalize Padé–Hanoi–Sierpiński Hierarchical Epidemic Theory (PHSET), a
+  mathematical epidemiology framework synthesizing (i) effective (n, n)-Padé rational envelopes,
+  valuation-cone exponential-gap uniqueness, and covering-system density barriers from
+  effective-pade-baker-lean4 (DOI: 10.5281/zenodo.24786370) with (ii) hierarchical Sierpiński
+  and Hanoi graph transit, domination, and sentinel metric-dimension theorems from
+  form-20490-hanoi-sierpinski (Concept DOI: 10.5281/zenodo.24711642). All algebraic, dynamical,
+  and combinatorial theorems are machine-checked in standalone Lean 4.36.0 (Init-only, zero
+  external imports, zero warnings, standard axioms [propext, Classical.choice, Quot.sound] only)
+  and cross-checked by 10,000 randomized exact-rational trials. We evaluate the theory's
+  falsifiable predictions against three public real-world datasets (JHU CSSE Global COVID-19,
+  JHU CSSE 3,342-County US COVID-19, and WHO/Rivers 2014–2015 West Africa Ebola), reporting both
+  strong empirical agreement and explicit discrepancies/identifiability limitations.
+keywords:
+  - mathematical-epidemiology
+  - lean4
+  - pade-approximants
+  - hanoi-graphs
+  - sierpinski-graphs
+  - sub-exponential-growth
+  - herd-immunity
+  - open-data-validation

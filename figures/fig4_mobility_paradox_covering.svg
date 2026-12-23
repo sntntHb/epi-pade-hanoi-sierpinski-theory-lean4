@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400">
+  <title>Figure 4: Hanoi-Sierpinski Mobility Paradox &amp; Covering-System Surveillance</title>
+  <rect width="760" height="400" fill="#ffffff"/>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1f2937; }
+    .title { font-size: 15px; font-weight: 700; }
+    .subtitle { font-size: 11px; fill: #4b5563; }
+    .axis-label { font-size: 11px; font-weight: 600; }
+    .tick { font-size: 10px; fill: #374151; }
+    .legend { font-size: 10px; }
+    .note { font-size: 9.5px; fill: #4b5563; }
+  </style>
+
+  <text x="20" y="24" class="title">Figure 4. Hanoi–Sierpiński Mobility Paradox &amp; Periodic Surveillance Blind-Spot Profile</text>
+  <text x="20" y="40" class="subtitle">Left: Sub-exponential Frame–Stewart transit Φ₄(n) vs. Sierpiński 2ⁿ−1 (log₁₀ scale). Right: Empirical JHU day-of-week reporting dips vs. covering barrier.</text>
+  <rect x="65" y="65" width="315" height="270" fill="#f9fafb" stroke="#d1d5db"/>
+  <line x1="65" y1="335.0" x2="380" y2="335.0" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="59" y="338.0" text-anchor="end" class="tick">10^0</text>
+  <line x1="65" y1="281.0" x2="380" y2="281.0" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="59" y="284.0" text-anchor="end" class="tick">10^1</text>
+  <line x1="65" y1="227.0" x2="380" y2="227.0" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="59" y="230.0" text-anchor="end" class="tick">10^2</text>
+  <line x1="65" y1="173.0" x2="380" y2="173.0" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="59" y="176.0" text-anchor="end" class="tick">10^3</text>
+  <line x1="65" y1="119.0" x2="380" y2="119.0" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="59" y="122.0" text-anchor="end" class="tick">10^4</text>
+  <line x1="65" y1="65.0" x2="380" y2="65.0" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="59" y="68.0" text-anchor="end" class="tick">10^5</text>
+  <line x1="65.0" y1="335" x2="65.0" y2="339" stroke="#374151"/>
+  <text x="65.0" y="351" text-anchor="middle" class="tick">1</text>
+  <line x1="110.0" y1="335" x2="110.0" y2="339" stroke="#374151"/>
+  <text x="110.0" y="351" text-anchor="middle" class="tick">3</text>
+  <line x1="155.0" y1="335" x2="155.0" y2="339" stroke="#374151"/>
+  <text x="155.0" y="351" text-anchor="middle" class="tick">5</text>
+  <line x1="200.0" y1="335" x2="200.0" y2="339" stroke="#374151"/>
+  <text x="200.0" y="351" text-anchor="middle" class="tick">7</text>
+  <line x1="245.0" y1="335" x2="245.0" y2="339" stroke="#374151"/>
+  <text x="245.0" y="351" text-anchor="middle" class="tick">9</text>
+  <line x1="290.0" y1="335" x2="290.0" y2="339" stroke="#374151"/>
+  <text x="290.0" y="351" text-anchor="middle" class="tick">11</text>
+  <line x1="335.0" y1="335" x2="335.0" y2="339" stroke="#374151"/>
+  <text x="335.0" y="351" text-anchor="middle" class="tick">13</text>
+  <line x1="380.0" y1="335" x2="380.0" y2="339" stroke="#374151"/>
+  <text x="380.0" y="351" text-anchor="middle" class="tick">15</text>
+  <polyline points="65.0,335.0 87.5,309.2 110.0,289.4 132.5,271.5 155.0,254.5 177.5,237.8 200.0,221.4 222.5,205.0 245.0,188.7 267.5,172.5 290.0,156.2 312.5,139.9 335.0,123.7 357.5,107.4 380.0,91.2" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+  <polyline points="65.0,335.0 87.5,309.2 110.0,297.3 132.5,283.5 155.0,274.8 177.5,268.6 200.0,259.5 222.5,253.0 245.0,247.9 267.5,243.7 290.0,237.1 312.5,231.9 335.0,227.7 357.5,224.1 380.0,221.0" fill="none" stroke="#1d4ed8" stroke-width="2.2"/>
+  <circle cx="65.0" cy="335.0" r="2.8" fill="#dc2626"/>
+  <circle cx="65.0" cy="335.0" r="2.8" fill="#1d4ed8"/>
+  <circle cx="87.5" cy="309.2" r="2.8" fill="#dc2626"/>
+  <circle cx="87.5" cy="309.2" r="2.8" fill="#1d4ed8"/>
+  <circle cx="110.0" cy="289.4" r="2.8" fill="#dc2626"/>
+  <circle cx="110.0" cy="297.3" r="2.8" fill="#1d4ed8"/>
+  <circle cx="132.5" cy="271.5" r="2.8" fill="#dc2626"/>
+  <circle cx="132.5" cy="283.5" r="2.8" fill="#1d4ed8"/>
+  <circle cx="155.0" cy="254.5" r="2.8" fill="#dc2626"/>
+  <circle cx="155.0" cy="274.8" r="2.8" fill="#1d4ed8"/>
+  <circle cx="177.5" cy="237.8" r="2.8" fill="#dc2626"/>
+  <circle cx="177.5" cy="268.6" r="2.8" fill="#1d4ed8"/>
+  <circle cx="200.0" cy="221.4" r="2.8" fill="#dc2626"/>
+  <circle cx="200.0" cy="259.5" r="2.8" fill="#1d4ed8"/>
+  <circle cx="222.5" cy="205.0" r="2.8" fill="#dc2626"/>
+  <circle cx="222.5" cy="253.0" r="2.8" fill="#1d4ed8"/>
+  <circle cx="245.0" cy="188.7" r="2.8" fill="#dc2626"/>
+  <circle cx="245.0" cy="247.9" r="2.8" fill="#1d4ed8"/>
+  <circle cx="267.5" cy="172.5" r="2.8" fill="#dc2626"/>
+  <circle cx="267.5" cy="243.7" r="2.8" fill="#1d4ed8"/>
+  <circle cx="290.0" cy="156.2" r="2.8" fill="#dc2626"/>
+  <circle cx="290.0" cy="237.1" r="2.8" fill="#1d4ed8"/>
+  <circle cx="312.5" cy="139.9" r="2.8" fill="#dc2626"/>
+  <circle cx="312.5" cy="231.9" r="2.8" fill="#1d4ed8"/>
+  <circle cx="335.0" cy="123.7" r="2.8" fill="#dc2626"/>
+  <circle cx="335.0" cy="227.7" r="2.8" fill="#1d4ed8"/>
+  <circle cx="357.5" cy="107.4" r="2.8" fill="#dc2626"/>
+  <circle cx="357.5" cy="224.1" r="2.8" fill="#1d4ed8"/>
+  <circle cx="380.0" cy="91.2" r="2.8" fill="#dc2626"/>
+  <circle cx="380.0" cy="221.0" r="2.8" fill="#1d4ed8"/>
+  <rect x="77" y="77" width="208" height="58" fill="#fff" fill-opacity="0.93" stroke="#d1d5db" rx="3"/>
+  <line x1="83" y1="90" x2="101" y2="90" stroke="#dc2626" stroke-width="2.2"/>
+  <text x="107" y="93" class="legend">Sierpiński diam(S_p^n) = 2ⁿ − 1</text>
+  <line x1="83" y1="106" x2="101" y2="106" stroke="#1d4ed8" stroke-width="2.2"/>
+  <text x="107" y="109" class="legend">Hanoi transit Φ₄(n) (4× lower n≥7)</text>
+  <text x="83" y="125" class="note">Simultaneously: hub density 6/(5np) &lt; 1/(p+1)</text>
+  <text x="222.5" y="369" text-anchor="middle" class="axis-label">Hierarchy Depth n (Scales)</text>
+  <text x="16" y="200.0" text-anchor="middle" transform="rotate(-90 16 200.0)" class="axis-label">Worst-Case Transit Steps (log₁₀)</text>
+  <rect x="445" y="65" width="295" height="270" fill="#f9fafb" stroke="#d1d5db"/>
+  <line x1="445" y1="335.0" x2="740" y2="335.0" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="439" y="338.0" text-anchor="end" class="tick">0.0</text>
+  <line x1="445" y1="296.4" x2="740" y2="296.4" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="439" y="299.4" text-anchor="end" class="tick">0.2</text>
+  <line x1="445" y1="257.9" x2="740" y2="257.9" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="439" y="260.9" text-anchor="end" class="tick">0.4</text>
+  <line x1="445" y1="219.3" x2="740" y2="219.3" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="439" y="222.3" text-anchor="end" class="tick">0.6</text>
+  <line x1="445" y1="180.7" x2="740" y2="180.7" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="439" y="183.7" text-anchor="end" class="tick">0.8</text>
+  <line x1="445" y1="142.1" x2="740" y2="142.1" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="439" y="145.1" text-anchor="end" class="tick">1.0</text>
+  <line x1="445" y1="103.6" x2="740" y2="103.6" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="439" y="106.6" text-anchor="end" class="tick">1.2</text>
+  <line x1="445" y1="65.0" x2="740" y2="65.0" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+  <text x="439" y="68.0" text-anchor="end" class="tick">1.4</text>
+  <line x1="445" y1="142.1" x2="740" y2="142.1" stroke="#059669" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <rect x="451.0" y="158.4" width="13" height="176.6" fill="#3b82f6"/>
+  <rect x="465.0" y="131.5" width="13" height="203.5" fill="#f97316"/>
+  <text x="464.0" y="350" text-anchor="middle" class="tick">Mon</text>
+  <rect x="493.1" y="140.5" width="13" height="194.5" fill="#3b82f6"/>
+  <rect x="507.1" y="124.8" width="13" height="210.2" fill="#f97316"/>
+  <text x="506.1" y="350" text-anchor="middle" class="tick">Tue</text>
+  <rect x="535.3" y="132.3" width="13" height="202.7" fill="#3b82f6"/>
+  <rect x="549.3" y="114.6" width="13" height="220.4" fill="#f97316"/>
+  <text x="548.3" y="350" text-anchor="middle" class="tick">Wed</text>
+  <rect x="577.4" y="122.9" width="13" height="212.1" fill="#3b82f6"/>
+  <rect x="591.4" y="132.8" width="13" height="202.2" fill="#f97316"/>
+  <text x="590.4" y="350" text-anchor="middle" class="tick">Thu</text>
+  <rect x="619.6" y="127.7" width="13" height="207.3" fill="#3b82f6"/>
+  <rect x="633.6" y="134.4" width="13" height="200.6" fill="#f97316"/>
+  <text x="632.6" y="350" text-anchor="middle" class="tick">Fri</text>
+  <rect x="661.7" y="148.4" width="13" height="186.6" fill="#3b82f6"/>
+  <rect x="675.7" y="172.7" width="13" height="162.3" fill="#f97316"/>
+  <text x="674.7" y="350" text-anchor="middle" class="tick">Sat</text>
+  <rect x="703.9" y="164.9" width="13" height="170.1" fill="#3b82f6"/>
+  <rect x="717.9" y="184.2" width="13" height="150.8" fill="#f97316"/>
+  <text x="716.9" y="350" text-anchor="middle" class="tick">Sun</text>
+  <rect x="455" y="75" width="218" height="48" fill="#fff" fill-opacity="0.93" stroke="#d1d5db" rx="3"/>
+  <rect x="461" y="82" width="10" height="8" fill="#3b82f6"/>
+  <text x="475" y="89" class="legend">US daily share (wknd/wkdy = 0.90)</text>
+  <rect x="461" y="95" width="10" height="8" fill="#f97316"/>
+  <text x="475" y="102" class="legend">UK daily share (wknd/wkdy = 0.76)</text>
+  <text x="461" y="117" class="note">Covering theorem: zero blind-spots ⇒ ∑ 1/mᵢ ≥ 1</text>
+  <text x="592.5" y="369" text-anchor="middle" class="axis-label">Day of Week (Spring 2020 JHU Reports)</text>
+  <text x="409" y="200.0" text-anchor="middle" transform="rotate(-90 409 200.0)" class="axis-label">Relative Daily Reporting Share</text>
+</svg>

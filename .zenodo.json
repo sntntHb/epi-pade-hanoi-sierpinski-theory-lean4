@@ -1,0 +1,40 @@
+{
+  "title": "Padé–Hanoi–Sierpiński Hierarchical Epidemic Theory (PHSET): Lean 4 Formalization and Multi-Scale Open-Data Empirical Validation",
+  "upload_type": "software",
+  "description": "<p>This repository presents <strong>Padé–Hanoi–Sierpiński Hierarchical Epidemic Theory (PHSET)</strong>, a mathematical epidemiology framework synthesizing two prior machine-checked Lean 4 theorem suites: (1) effective (n, n)-Padé rational approximation, multi-scale exponential-gap uniqueness, and covering-system density barriers from <code>effective-pade-baker-lean4</code> (DOI: 10.5281/zenodo.24786370), and (2) hierarchical Sierpiński vs. Hanoi graph transit, domination, and sentinel metric-dimension theorems from <code>form-20490-hanoi-sierpinski</code> (Concept DOI: 10.5281/zenodo.24711642).</p><p>The standalone Lean 4.36.0 formalization (<code>PadeHanoiSierpinskiEpidemiology.lean</code>, 2,593 lines, 222 theorems, 61 definitions, 699 audited declarations, 0 external imports, 0 warnings, standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only) proves: exact (1, 1)-to-(2, 2) Padé Wronskian and 5-step strictly nested rational envelopes for heterogeneous-susceptibility herd immunity p_c(ν, R_0) = 1 − R_0^(−ν); irreversible unique variant takeover and resonance-ray invariance; a covering-system zero-blind-spot surveillance budget lower bound (∑ 1/m_i ≥ 1); the Hanoi–Sierpiński Mobility Paradox; and the unified PHS-GEM right-skewed peak burden theorem C_peak/K = qν/(qν+1) &lt; 1/2, cross-checked by 10,000 exact-rational trials (<code>verify_all.py</code>).</p><p>In addition to the formal theory (release <code>v1.0.0</code>), <code>scripts/validate_open_data.py</code> evaluates PHSET's falsifiable predictions against three public real-world datasets (JHU CSSE Global COVID-19, JHU CSSE 3,342-County US COVID-19, and WHO/Rivers 2014–2015 West Africa Ebola), documenting both strong empirical agreement (US county planar S_4^n frontier q = 0.5059, R² = 0.9916 vs. exponential R² = 0.0457; 51-day core–periphery arrival gap r = −0.799; full-wave ΔAIC = +80.8 to +426.6) and explicit empirical discrepancies/identifiability limitations (Japan near-exponential early wave, NPI–heterogeneity confounding, incomplete-wave unidentifiability, and reporting artifacts). Includes full manuscript, LaTeX source, compiled PDF, and four vector SVG figures.</p>",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "mathematical epidemiology",
+    "Lean 4",
+    "formal verification",
+    "Pade approximants",
+    "Hanoi graphs",
+    "Sierpinski graphs",
+    "sub-exponential growth",
+    "herd immunity",
+    "open-data validation"
+  ],
+  "license": "mit",
+  "version": "v1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/sntntHb/epi-pade-hanoi-sierpinski-theory-lean4",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.24786370",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24711642",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}
